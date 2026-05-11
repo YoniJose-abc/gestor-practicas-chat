@@ -1,0 +1,46 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
+  min-height: 100vh;
+  color: white;
+  padding: 30px;
+}
+
+.container{
+  width: 95%;
+  max-width: 1400px;
+  margin: auto;
+}
+.dark{
+  min-height: 100vh;
+}
+
+.light{
+  min-height: 100vh;
+  background: #f1f5f9;
+  color: black;
+}
+
+.light .card,
+.light .formulario,
+.light .header{
+  background: white;
+  color: black;
+}
+
+.theme-btn{
+  margin-top: 15px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(to right, #2563eb, #7c3aed);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}

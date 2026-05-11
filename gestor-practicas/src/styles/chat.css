@@ -1,0 +1,77 @@
+.chat-container{
+  margin-top: 40px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(15px);
+  border-radius: 24px;
+  padding: 30px;
+}
+
+.chat-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.estado{
+  padding: 10px 16px;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.conectado{
+  background: #16a34a;
+}
+
+.desconectado{
+  background: #dc2626;
+}
+
+.mensajes{
+  height: 350px;
+  overflow-y: auto;
+  background: rgba(255,255,255,0.05);
+  border-radius: 18px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+.mensaje{
+  background: rgba(255,255,255,0.08);
+  padding: 15px;
+  border-radius: 14px;
+  margin-bottom: 15px;
+}
+
+.mensaje.sistema{
+  background: rgba(59,130,246,0.2);
+  border-left: 4px solid #3b82f6;
+}
+
+.mensaje-info{
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.chat-formulario{
+  display: flex;
+  gap: 10px;
+}
+
+.chat-formulario input{
+  flex: 1;
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+}
+
+.chat-formulario button{
+  padding: 14px 20px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(to right, #2563eb, #7c3aed);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}

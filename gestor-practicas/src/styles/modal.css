@@ -1,0 +1,40 @@
+.modal-overlay{
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal{
+  background: #0f172a;
+  padding: 35px;
+  border-radius: 20px;
+  text-align: center;
+}
+.toast{
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #2563eb;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 12px;
+  font-weight: bold;
+  animation: aparecerToast 0.4s ease;
+}
+
+@keyframes aparecerToast{
+
+  from{
+    opacity: 0;
+    transform: translateX(40px);
+  }
+
+  to{
+    opacity: 1;
+    transform: translateX(0px);
+  }
+
+}
